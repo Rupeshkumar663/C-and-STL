@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "TSRN.C": "cpp",
+        "TNRS.C": "cpp",
+        "TSRS.C": "cpp",
+        "stdio.h": "c"
+    }
+}
